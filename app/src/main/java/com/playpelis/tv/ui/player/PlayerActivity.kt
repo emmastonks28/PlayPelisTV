@@ -223,7 +223,6 @@ class PlayerActivity : AppCompatActivity() {
         val url = providers[index]
         mainProviderUrl = url
         Log.i(TAG, "Proveedor [${index + 1}/${providers.size}]: $url")
-        showLoading("Proveedor ${index + 1}/${providers.size}...")
         binding.webViewEmbed.isVisible = true
         binding.webViewEmbed.loadUrl(url)
     }
