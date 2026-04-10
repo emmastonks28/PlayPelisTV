@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\activity_detail.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_cast.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_cast.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_content_row.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_content_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\activity_player.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_content_card.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_content_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\activity_search.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_episode.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_episode.xml"
+    },
+    {
+        "merged": "com.playpelis.tv.app-mergeDebugResources-44:/layout/activity_player.xml",
+        "source": "com.playpelis.tv.app-main-47:/layout/activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_season_chip.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_season_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\item_search_result.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_search_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-mergeDebugResources-44:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_home.xml"
+    }
+]

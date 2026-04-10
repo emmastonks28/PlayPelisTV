@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- ExoPlayer (usado cuando se intercepta m3u8 sin ads) -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:use_controller="false"
+        app:resize_mode="fit"
+        app:surface_type="texture_view"
+        android:visibility="gone" />
+
+    <!-- WebView embed player (vidsrc.to fallback con controles propios) -->
+    <WebView
+        android:id="@+id/web_view_embed"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- Loading / estado -->
+    <LinearLayout
+        android:id="@+id/loading_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#AA000000">
+
+        <ProgressBar
+            android:id="@+id/progress_buffering"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:indeterminateTint="@color/white" />
+
+        <TextView
+            android:id="@+id/tv_loading_msg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Cargando..."
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Error message -->
+    <TextView
+        android:id="@+id/tv_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@color/accent_primary"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:background="#AA000000"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <!-- Top overlay: título (solo ExoPlayer) -->
+    <LinearLayout
+        android:id="@+id/top_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/bg_player_top_gradient"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_player_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/tv_player_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- Bottom controls (solo ExoPlayer) -->
+    <LinearLayout
+        android:id="@+id/controls_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/bg_player_bottom_gradient"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btn_rewind_30"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="⏪30"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:background="@drawable/bg_player_btn"
+                android:focusable="true"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.AppCompat.Button.Borderless" />
+
+            <Button
+                android:id="@+id/btn_rewind_10"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="⏪10"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:background="@drawable/bg_player_btn"
+                android:focusable="true"
+                android:layout_marginEnd="16dp"
+                style="@style/Widget.AppCompat.Button.Borderless" />
+
+            <Button
+                android:id="@+id/btn_play_pause"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:text="▶"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:background="@drawable/bg_player_btn_main"
+                android:focusable="true"
+                android:elevation="4dp"
+                style="@style/Widget.AppCompat.Button.Borderless" />
+
+            <Button
+                android:id="@+id/btn_forward_10"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="10⏩"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:background="@drawable/bg_player_btn"
+                android:focusable="true"
+                android:layout_marginStart="16dp"
+                style="@style/Widget.AppCompat.Button.Borderless" />
+
+            <Button
+                android:id="@+id/btn_forward_30"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="30⏩"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:background="@drawable/bg_player_btn"
+                android:focusable="true"
+                android:layout_marginStart="8dp"
+                style="@style/Widget.AppCompat.Button.Borderless" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

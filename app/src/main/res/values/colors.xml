@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_primary">#0D0D0D</color>
+    <color name="bg_secondary">#1A1A2E</color>
+    <color name="bg_header">#0A0A0A</color>
+    <color name="bg_card">#1E1E2E</color>
+    <color name="bg_overlay">#CC000000</color>
+    <color name="bg_surface">#252535</color>
+
+    <!-- Accents -->
+    <color name="accent_primary">#E50914</color>
+    <color name="accent_secondary">#F5A623</color>
+    <color name="accent_light">#FF6B6B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C8</color>
+    <color name="text_hint">#606070</color>
+    <color name="text_disabled">#404050</color>
+
+    <!-- UI -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="divider">#2A2A3A</color>
+
+    <!-- Semantic -->
+    <color name="color_rating">#F5C518</color>
+    <color name="color_success">#4CAF50</color>
+    <color name="color_error">#E50914</color>
+    <color name="color_warning">#FF9800</color>
+
+    <!-- Focus state -->
+    <color name="focus_border">#E50914</color>
+    <color name="focus_border_light">#FF6B6B</color>
+
+    <!-- Badge backgrounds -->
+    <color name="badge_movie">#1565C0</color>
+    <color name="badge_tv">#6A1B9A</color>
+    <color name="badge_rating_bg">#CC000000</color>
+</resources>

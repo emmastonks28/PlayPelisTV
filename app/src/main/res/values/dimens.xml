@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen padding -->
+    <dimen name="screen_padding">32dp</dimen>
+    <dimen name="section_padding">24dp</dimen>
+    <dimen name="item_spacing">12dp</dimen>
+
+    <!-- Card dimensions (2:3 poster ratio) -->
+    <dimen name="card_width">140dp</dimen>
+    <dimen name="card_height">210dp</dimen>
+
+    <!-- Card dimensions large -->
+    <dimen name="card_width_large">180dp</dimen>
+    <dimen name="card_height_large">270dp</dimen>
+
+    <!-- Border radius -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="btn_corner_radius">8dp</dimen>
+    <dimen name="chip_corner_radius">20dp</dimen>
+    <dimen name="circle_corner_radius">50dp</dimen>
+
+    <!-- Focus border -->
+    <dimen name="focus_border_width">3dp</dimen>
+
+    <!-- Header height -->
+    <dimen name="header_height">72dp</dimen>
+
+    <!-- Player controls size -->
+    <dimen name="player_btn_size">64dp</dimen>
+    <dimen name="player_btn_main_size">72dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_heading_large">36sp</dimen>
+    <dimen name="text_heading">24sp</dimen>
+    <dimen name="text_subheading">18sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_small">11sp</dimen>
+</resources>

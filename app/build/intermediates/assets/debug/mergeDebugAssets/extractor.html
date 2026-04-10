@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"></head>
+<body>
+<script src="js/local_imports.js"></script>
+<script src="js/app.js"></script>
+<script>
+var api = null;
+
+var nativeApiImpl = {
+    fetchDataAsync: function(request) {
+        return new Promise(function(resolve, reject) {
+            try {
+                var json = JSON.stringify(request);
+                var result = AndroidBridge.fetchData(json);
+                if (result !== null && result !== undefined && result !== 'null') {
+                    resolve(result);
+                } else {
+                    resolve(null);
+                }
+            } catch(e) {
+                AndroidBridge.onError('fetchDataAsync: ' + e.toString());
+                reject(e);
+            }
+        });
+    }
+};
+
+function initApi() {
+    try {
+        api = window.createApi(nativeApiImpl, {});
+        api.requestDataJs(encodeURIComponent(JSON.stringify({
+            nameFunc: 'loadAllAndGetConstants',
+            args: {}
+        })));
+        AndroidBridge.onLog('API OK');
+    } catch(e) {
+        AndroidBridge.onError('initApi: ' + e.toString());
+    }
+}
+
+window.extractStream = function(siteUrl, movieTitle, originalTitle) {
+    try {
+        if (!api) initApi();
+
+        AndroidBridge.onLog('extractStream url: ' + siteUrl);
+
+        var req1 = encodeURIComponent(JSON.stringify({
+            nameFunc: 'getDeepLinksOptsByLink',
+            args: {
+                urlLink: siteUrl,
+                nameSite: 'PlayPelis',
+                isCast: false
+            }
+        }));
+
+        api.requestDataJs(req1).then(function(result) {
+            AndroidBridge.onLog('getDeepLinksOptsByLink result: ' + JSON.stringify(result));
+            var opts = result && result.opts ? result.opts : [];
+            if (!opts || opts.length === 0) {
+                AndroidBridge.onError('Sin opciones de embed. Resultado: ' + JSON.stringify(result));
+                return;
+            }
+            // Pasar todos los deepLinks al Kotlin para que intente interceptar el stream
+            var deepLinks = [];
+            for (var i = 0; i < opts.length; i++) {
+                var dl = opts[i].deepLink || opts[i].url || opts[i].link;
+                if (dl) deepLinks.push(dl);
+            }
+            AndroidBridge.onLog('deepLinks encontrados: ' + deepLinks.length);
+            if (deepLinks.length > 0) {
+                // Intentar primero extraer via getLinkExtractor
+                tryLinkExtractor(deepLinks, 0);
+            } else {
+                AndroidBridge.onError('No hay deepLinks en opts');
+            }
+        }).catch(function(e) {
+            AndroidBridge.onError('getDeepLinksOptsByLink error: ' + e.toString());
+        });
+
+    } catch(e) {
+        AndroidBridge.onError('extractStream: ' + e.toString());
+    }
+};
+
+function tryLinkExtractor(deepLinks, index) {
+    if (index >= deepLinks.length) {
+        AndroidBridge.onError('Todos los ' + deepLinks.length + ' embeds fallaron en getLinkExtractor');
+        return;
+    }
+
+    var deepLink = deepLinks[index];
+    AndroidBridge.onLog('getLinkExtractor[' + index + ']: ' + deepLink);
+
+    var req2 = encodeURIComponent(JSON.stringify({
+        nameFunc: 'getLinkExtractor',
+        args: { optLink: deepLink, isCast: false }
+    }));
+
+    api.requestDataJs(req2).then(function(result) {
+        AndroidBridge.onLog('getLinkExtractor[' + index + '] result: ' + JSON.stringify(result));
+        if (result && result.file) {
+            AndroidBridge.onLog('Stream directo encontrado: ' + result.file);
+            AndroidBridge.onStreamFound(
+                result.file,
+                result.typePlay || 'hls',
+                JSON.stringify(result.headers || {})
+            );
+        } else {
+            // getLinkExtractor falló, intentar con WebView interception
+            AndroidBridge.onLog('getLinkExtractor sin resultado, probando WebView: ' + deepLink);
+            AndroidBridge.onLoadEmbedInWebView(deepLink);
+        }
+    }).catch(function(e) {
+        AndroidBridge.onLog('getLinkExtractor[' + index + '] error: ' + e.toString() + ' — probando WebView');
+        AndroidBridge.onLoadEmbedInWebView(deepLinks[index]);
+    });
+}
+
+initApi();
+</script>
+</body>
+</html>

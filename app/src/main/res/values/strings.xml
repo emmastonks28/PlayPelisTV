@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlayPelis TV</string>
+    <string name="splash_subtitle">Tu cine en casa</string>
+
+    <!-- Search -->
+    <string name="search_hint">Buscar películas y series…</string>
+    <string name="search_title">Buscar</string>
+    <string name="search_no_results">Sin resultados. Intenta con otro término.</string>
+    <string name="search_hint_start">Escribe al menos 2 caracteres para buscar</string>
+
+    <!-- Home rows -->
+    <string name="row_trending">🔥 Tendencias</string>
+    <string name="row_popular_movies">🎬 Películas Populares</string>
+    <string name="row_popular_tv">📺 Series Populares</string>
+    <string name="row_upcoming">🗓️ Próximos Estrenos</string>
+    <string name="row_top_rated_movies">⭐ Películas Mejor Valoradas</string>
+    <string name="row_top_rated_tv">⭐ Series Mejor Valoradas</string>
+    <string name="row_favorites">❤️ Mis Favoritos</string>
+
+    <!-- Detail sections -->
+    <string name="section_seasons">Temporadas</string>
+    <string name="section_episodes">Episodios</string>
+    <string name="section_cast">Reparto</string>
+    <string name="section_trailers">Tráilers</string>
+
+    <!-- Buttons -->
+    <string name="btn_play">▶ Reproducir</string>
+    <string name="btn_add_favorite">♡ Favorito</string>
+    <string name="btn_remove_favorite">♥ Favorito</string>
+    <string name="btn_trailer">▶ Tráiler</string>
+    <string name="btn_retry">Reintentar</string>
+    <string name="btn_back">←</string>
+
+    <!-- Content descriptions -->
+    <string name="poster_desc">Póster</string>
+    <string name="backdrop_desc">Imagen de fondo</string>
+    <string name="cast_photo_desc">Foto de actor</string>
+    <string name="episode_still_desc">Imagen del episodio</string>
+
+    <!-- Player -->
+    <string name="player_exit_title">Salir del reproductor</string>
+    <string name="player_exit_message">¿Deseas salir? Se guardará tu progreso.</string>
+    <string name="player_exit_confirm">Salir</string>
+    <string name="player_exit_cancel">Continuar</string>
+    <string name="player_error">Error de reproducción</string>
+    <string name="player_buffering">Cargando…</string>
+
+    <!-- Errors -->
+    <string name="error_network">Error de conexión. Verifica tu internet.</string>
+    <string name="error_content">No se pudo cargar el contenido.</string>
+    <string name="error_player">No se pudo reproducir el contenido.</string>
+
+    <!-- Info labels -->
+    <string name="label_movie">PELÍCULA</string>
+    <string name="label_tv_show">SERIE</string>
+    <string name="label_season">Temporada</string>
+    <string name="label_episode">Episodio</string>
+</resources>

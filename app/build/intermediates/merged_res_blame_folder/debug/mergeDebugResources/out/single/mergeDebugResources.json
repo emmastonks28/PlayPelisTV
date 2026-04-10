@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_play_overlay.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_play_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_search_input.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_search_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_episode.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_episode.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_content_row.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_content_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.playpelis.tv.app-debug-45:/layout_activity_player.xml.flat",
+        "source": "com.playpelis.tv.app-main-47:/layout/activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_activity_player.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_badge_year.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_badge_year.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_badge_type.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_badge_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_card_shape.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_card_shape.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_search_result.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_search_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_season_chip.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_season_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_activity_detail.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_player_btn_main.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_player_btn_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_detail_gradient.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_detail_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_placeholder_poster.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\placeholder_poster.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_activity_search.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_search_btn.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_search_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_badge_rating.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_badge_rating.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_player_btn.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_player_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_player_top_gradient.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_player_top_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_content_card.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_content_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_season_chip.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_season_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_button_secondary.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_button_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\layout_item_cast.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\layout\\item_cast.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_banner_tv.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\banner_tv.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_placeholder_person.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\placeholder_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_button_circle.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_button_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_card_focus.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_card_focus.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_bg_player_bottom_gradient.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\bg_player_bottom_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\drawable_placeholder_backdrop.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\drawable\\placeholder_backdrop.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-debug-45:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Usuario\\.gradle\\daemon\\8.9\\com.playpelis.tv.app-main-47:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    }
+]
